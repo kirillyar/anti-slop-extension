@@ -1,0 +1,17 @@
+# Generated code (spec-as-source: generate your own, see README.md)
+build/
+
+# Tooling output
+node_modules/
+dist/
+test-results/
+.web-ext-artifacts/
+web-ext-artifacts/
+*.xpi
+
+# Secrets and editor files
+.env*
+.idea/
+
+# Your Firefox add-on id (SPEC §4.2): personal, must survive regeneration
+gecko-id.txt

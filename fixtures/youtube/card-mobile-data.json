@@ -1,0 +1,74 @@
+{
+  "videoId": "7FuiN9rr4qM",
+  "headline": {
+    "runs": [
+      {
+        "text": "The Chronicles of Bone: The Last Assassin II | Dark Fantasy Full AI Film"
+      }
+    ]
+  },
+  "shortBylineText": {
+    "runs": [
+      {
+        "text": "When Crowns Bleed",
+        "navigationEndpoint": {
+          "clickTrackingParams": "X",
+          "commandMetadata": {
+            "webCommandMetadata": {
+              "url": "/@WhenCrownsBleed",
+              "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+              "rootVe": 3611,
+              "apiUrl": "/youtubei/v1/browse"
+            }
+          },
+          "browseEndpoint": {
+            "browseId": "UCtuyCI2Yp0OKjSeVD7qzHCg",
+            "canonicalBaseUrl": "/@WhenCrownsBleed"
+          }
+        }
+      }
+    ]
+  },
+  "channelThumbnail": {
+    "channelThumbnailWithLinkRenderer": {
+      "thumbnail": {
+        "thumbnails": [
+          {
+            "url": "https://yt3.ggpht.com/91kyR_KB21TiJqCy0ZywNLI7zWUVr1WeLlGdgvue-aBtqHv5_yA0WRgpAxakYJxKKuPIYIPdSA=s68-c-k-c0x00ffffff-no-rj",
+            "width": 68,
+            "height": 68
+          }
+        ]
+      },
+      "navigationEndpoint": {
+        "clickTrackingParams": "X",
+        "commandMetadata": {
+          "webCommandMetadata": {
+            "url": "/@WhenCrownsBleed",
+            "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+            "rootVe": 3611,
+            "apiUrl": "/youtubei/v1/browse"
+          }
+        },
+        "browseEndpoint": {
+          "browseId": "UCtuyCI2Yp0OKjSeVD7qzHCg",
+          "canonicalBaseUrl": "/@WhenCrownsBleed"
+        }
+      }
+    }
+  },
+  "lengthText": {
+    "runs": [
+      {
+        "text": "38:39"
+      }
+    ]
+  },
+  "shortViewCountText": {
+    "runs": [
+      {
+        "text": "661K views"
+      }
+    ]
+  }
+}

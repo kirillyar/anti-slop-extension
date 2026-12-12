@@ -1,0 +1,91 @@
+{
+  "contentId": "7FuiN9rr4qM",
+  "contentType": "LOCKUP_CONTENT_TYPE_VIDEO",
+  "metadata": {
+    "lockupMetadataViewModel": {
+      "title": {
+        "content": "The Chronicles of Bone: The Last Assassin II | Dark Fantasy Full AI Film"
+      },
+      "image": {
+        "decoratedAvatarViewModel": {
+          "avatar": {
+            "avatarViewModel": {
+              "image": {
+                "sources": [
+                  {
+                    "url": "https://yt3.ggpht.com/91kyR_KB21TiJqCy0ZywNLI7zWUVr1WeLlGdgvue-aBtqHv5_yA0WRgpAxakYJxKKuPIYIPdSA=s68-c-k-c0x00ffffff-no-rj",
+                    "width": 68,
+                    "height": 68
+                  }
+                ]
+              },
+              "avatarImageSize": "AVATAR_SIZE_M"
+            }
+          },
+          "a11yLabel": "Go to channel When Crowns Bleed",
+          "rendererContext": {
+            "commandContext": {
+              "onTap": {
+                "innertubeCommand": {
+                  "clickTrackingParams": "X",
+                  "commandMetadata": {
+                    "webCommandMetadata": {
+                      "url": "/@WhenCrownsBleed",
+                      "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                      "rootVe": 3611,
+                      "apiUrl": "/youtubei/v1/browse"
+                    }
+                  },
+                  "browseEndpoint": {
+                    "browseId": "UCtuyCI2Yp0OKjSeVD7qzHCg",
+                    "canonicalBaseUrl": "/@WhenCrownsBleed"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "metadata": {
+        "contentMetadataViewModel": {
+          "metadataRows": [
+            {
+              "metadataParts": [
+                {
+                  "text": {
+                    "content": "When Crowns Bleed"
+                  }
+                }
+              ]
+            },
+            {
+              "metadataParts": [
+                {
+                  "text": {
+                    "content": "661K"
+                  },
+                  "accessibilityLabel": "661 thousand views",
+                  "leadingIcon": {
+                    "name": "PLAY_ARROW_OUTLINED",
+                    "height": 12,
+                    "width": 12,
+                    "marginEndToken": {
+                      "spacing": 2
+                    }
+                  }
+                },
+                {
+                  "text": {
+                    "content": "1mo ago"
+                  },
+                  "accessibilityLabel": "1 month ago"
+                }
+              ]
+            }
+          ],
+          "delimiter": " "
+        }
+      }
+    }
+  }
+}

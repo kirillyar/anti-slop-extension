@@ -1,0 +1,17 @@
+{
+  "name": "anti-slop-extension-acceptance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Black-box acceptance tests for any implementation of the Anti-Slop spec (live YouTube).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 e2e/*.test.js"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}
